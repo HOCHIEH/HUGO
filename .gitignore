@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+__MACOSX/
+
+# Windows
+Thumbs.db
