@@ -6,3 +6,7 @@ __MACOSX/
 
 # Windows
 Thumbs.db
+
+# 超大文件（超过 GitHub 100MB 限制，已改用 Git LFS 处理）
+书本资料/小学课本/三年级/数学-三年级上.pdf
+书本资料/幼小衔接/洪恩识字/601-1300.pdf
